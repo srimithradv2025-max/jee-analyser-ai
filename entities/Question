@@ -1,0 +1,64 @@
+{
+  "name": "Question",
+  "type": "object",
+  "properties": {
+    "subject": {
+      "type": "string",
+      "enum": [
+        "mathematics",
+        "physics",
+        "chemistry"
+      ],
+      "description": "Subject"
+    },
+    "chapter": {
+      "type": "string",
+      "description": "Chapter name e.g. Calculus, Mechanics"
+    },
+    "question_text": {
+      "type": "string",
+      "description": "The question text"
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Answer options A, B, C, D"
+    },
+    "correct_answer": {
+      "type": "string",
+      "description": "Correct option letter (A/B/C/D)"
+    },
+    "year": {
+      "type": "number",
+      "description": "Year of the question"
+    },
+    "frequency": {
+      "type": "number",
+      "description": "How frequently this topic appears (count)"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ],
+      "description": "Difficulty level"
+    },
+    "explanation": {
+      "type": "string",
+      "description": "Solution explanation"
+    },
+    "is_frequently_asked": {
+      "type": "boolean",
+      "description": "Whether this is a frequently asked type"
+    }
+  },
+  "required": [
+    "subject",
+    "chapter",
+    "question_text"
+  ]
+}

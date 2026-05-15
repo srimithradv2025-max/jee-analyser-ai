@@ -1,0 +1,44 @@
+{
+  "name": "Paper",
+  "type": "object",
+  "properties": {
+    "subject": {
+      "type": "string",
+      "enum": [
+        "mathematics",
+        "physics",
+        "chemistry"
+      ],
+      "description": "Subject of the paper"
+    },
+    "year": {
+      "type": "number",
+      "description": "Year of the paper"
+    },
+    "title": {
+      "type": "string",
+      "description": "Title of the paper e.g. JEE Main 2025 Shift 1"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL of the uploaded PDF file"
+    },
+    "session": {
+      "type": "string",
+      "enum": [
+        "JEE Main",
+        "JEE Advanced"
+      ],
+      "description": "Exam session"
+    },
+    "shift": {
+      "type": "string",
+      "description": "Shift info e.g. Shift 1, Shift 2"
+    }
+  },
+  "required": [
+    "subject",
+    "year",
+    "title"
+  ]
+}

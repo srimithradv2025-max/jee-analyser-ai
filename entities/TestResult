@@ -1,0 +1,62 @@
+{
+  "name": "TestResult",
+  "type": "object",
+  "properties": {
+    "subject": {
+      "type": "string",
+      "enum": [
+        "mathematics",
+        "physics",
+        "chemistry"
+      ]
+    },
+    "chapter": {
+      "type": "string",
+      "description": "Chapter tested"
+    },
+    "total_questions": {
+      "type": "number"
+    },
+    "correct": {
+      "type": "number"
+    },
+    "incorrect": {
+      "type": "number"
+    },
+    "unattempted": {
+      "type": "number"
+    },
+    "score": {
+      "type": "number",
+      "description": "Score with +4/-1 marking"
+    },
+    "time_taken_seconds": {
+      "type": "number"
+    },
+    "answers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "question_id": {
+            "type": "string"
+          },
+          "selected": {
+            "type": "string"
+          },
+          "correct": {
+            "type": "string"
+          },
+          "is_correct": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "subject",
+    "total_questions",
+    "score"
+  ]
+}
